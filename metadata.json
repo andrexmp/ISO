@@ -1,0 +1,6 @@
+{
+  "name": "Portal Kruse - Plataforma ISO",
+  "description": "Módulo de Plataforma ISO para el Portal Kruse, con mapa interactivo de procesos, gestión de requisitos, control documental y notas persistentes para normas ISO 45001 e ISO 39001.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
